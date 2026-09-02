@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+unpackage/
+.hbuilderx/
+.DS_Store
+*.local
+.claude/
+*.log
+.env
+001.产品PRD产品经理/

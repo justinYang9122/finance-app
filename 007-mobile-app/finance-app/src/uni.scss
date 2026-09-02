@@ -1,0 +1,37 @@
+/**
+ * 财务管家 - 全局 SCSS 变量（设计系统 Token）
+ * 主题：红色为主 + 黑色为辅
+ */
+
+/* 主色 */
+$primary: #E63946; // 主红
+$primary-dark: #C1121F; // 深红
+$accent: #1A1A1A; // 辅黑
+
+/* 语义色 */
+$income: #7dd3c0; // 收入 - 薄荷绿
+$expense: #ffa09b; // 支出 - 珊瑚红
+$success: #10b981;
+$error: #ef4444;
+
+/* 表面色 */
+$bg-cream: #ffffff; // 白色页面背景
+$pale-pink-white: #FDECEC; // 淡红底（选中态/项背景）
+$surface-container: #efeded; // 分隔线/浅灰
+$surface-input: #f5f3f3; // 输入框背景
+
+/* 文字色 */
+$on-surface: #1b1c1c;
+$on-surface-variant: #514345;
+$text-muted: #8e8e8e;
+$text-light: #837375;
+
+/* 边框 */
+$outline: #e5e5e5;
+
+/* 渐变 */
+$gradient-primary: linear-gradient(135deg, #E63946 0%, #C1121F 50%, #1A1A1A 100%);
+
+/* 阴影 */
+$shadow-card: 0 8rpx 24rpx rgba(230, 57, 70, 0.15);
+$shadow-fab: 0 16rpx 40rpx rgba(198, 17, 31, 0.4);

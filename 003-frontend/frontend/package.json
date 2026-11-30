@@ -3,16 +3,19 @@
   "version": "1.0.0",
   "description": "财务管家前端测试套件",
   "scripts": {
-    "test": "vitest",
+    "test": "vitest run",
     "test:ui": "vitest run tests/ui",
     "test:ft": "vitest run tests/functional",
     "test:e2e": "playwright test",
-    "test:report": "allure serve tests/reports/allure-results",
+    "test:report": "allure serve allure-results",
     "test:all": "vitest run && playwright test"
   },
   "devDependencies": {
-    "vitest": "^1.0.0",
     "@playwright/test": "^1.40.0",
-    "allure-commandline": "^2.24.0"
+    "allure-commandline": "^2.24.0",
+    "allure-playwright": "^3.15.0",
+    "allure-vitest": "^3.15.0",
+    "jsdom": "^24.0.0",
+    "vitest": "^1.0.0"
   }
 }

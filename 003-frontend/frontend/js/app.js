@@ -71,7 +71,7 @@ const Storage = {
   // 获取所有用户
   getUsers() {
     try {
-      return JSON.parse(localStorage.getItem(this.prefix + 'users') || {};
+      return JSON.parse(localStorage.getItem(this.prefix + 'users') || '{}');
     } catch {
       return {};
     }
@@ -236,7 +236,7 @@ const Utils = {
   getCurrentMonthRange() {
     const now = new Date();
     const start = new Date(now.getFullYear(), now.getMonth(), 1);
-    const end = new Date(now.getFullYear(), now.getMonth() + 1, 0);
+    const end = new Date(now.getFullYear(), now.getMonth() + 1, 0, 23, 59, 59, 999);
     return { start, end };
   },
 

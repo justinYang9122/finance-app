@@ -32,3 +32,15 @@
 5. 跨端 App：`cd 007-mobile-app/finance-app && npm install && npm run dev:h5`
 
 > 各模块的详细说明见对应目录内的 README 与设计文档。
+
+## 测试
+
+```bash
+cd 003-frontend/frontend
+
+npm run test        # Vitest：页面结构（jsdom）与核心模块功能测试
+npm run test:e2e    # Playwright：登录/注册/记账/统计 端到端测试（自动拉起前后端服务）
+npm run test:report # Allure 报告渲染（需 Java 环境），结果文件在 allure-results/
+```
+
+测试结果（Allure 原始数据）已随仓库提交在 `003-frontend/frontend/allure-results/`。

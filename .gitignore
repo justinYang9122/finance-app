@@ -12,3 +12,4 @@ unpackage/
 test-results/
 playwright-report/
 allure-report/
+003-frontend/frontend/tests/README.md
